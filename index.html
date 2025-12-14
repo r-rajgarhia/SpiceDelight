@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spice Delight</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navbar">
+      <div class="logo">Spice Delight</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <h1>Welcome to Spice Delight</h1>
+      <p>Experience the fusion of spices and flavors!</p>
+    </div>
+  </header>
+
+  <section class="menu-section" id="menu">
+    <h2>Our Popular Dishes</h2>
+    <div class="menu-items">
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/400x300/?curry" alt="Spicy Chicken Curry" />
+        <h3>Spicy Chicken Curry</h3>
+        <p>Rich, aromatic curry with tender chicken pieces.</p>
+        <span>$12.99</span>
+      </div>
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/400x300/?pasta" alt="Creamy Alfredo Pasta" />
+        <h3>Creamy Alfredo Pasta</h3>
+        <p>Delicious pasta tossed in a creamy alfredo sauce.</p>
+        <span>$10.49</span>
+      </div>
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/400x300/?burger" alt="Gourmet Veggie Burger" />
+        <h3>Gourmet Veggie Burger</h3>
+        <p>A juicy, plant-based burger packed with flavor.</p>
+        <span>$9.99</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <h2>About Us</h2>
+    <p>
+      Spice Delight was born from a passion for rich flavors and cultural fusion. Nestled in the heart of the city, we offer a cozy and vibrant atmosphere where every meal is a journey. From handcrafted spices to world-inspired recipes, our dishes are designed to delight your taste buds and warm your soul.
+    </p>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p><strong>Address:</strong> 123 Flavor Street, Taste City</p>
+      <p><strong>Email:</strong> contact@spicedelight.com</p>
+      <p><strong>Phone:</strong> +1 234 567 8900</p>
+    </div>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Spice Delight. All rights reserved.</p>
+  </footer>
+<script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "3dc0dcd7-c3b7-4cc1-9706-7e5160de6a47", // The ID of this integration.
+    region: "eu-de", // The region your integration is hosted in.
+    serviceInstanceID: "afbcdd73-cc48-4604-8ca1-b94202370d30", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+</body>
+</html>
